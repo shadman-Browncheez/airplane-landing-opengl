@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Airplane Landing Scene – OpenGL" width="100%"/>
+<img src="banner.svg" alt="Airplane Landing Scene – OpenGL" width="100%"/>
 
 <br/>
 
@@ -16,7 +16,7 @@
 ---
 
 <div align="center">
-<img src="screenshots/demo.gif" alt="Animated demo" width="640"/>
+<img src="demo.gif" alt="Animated demo" width="640"/>
 </div>
 
 ## 📖 About
@@ -49,9 +49,9 @@ A **Computer Graphics** course project. Everything on screen, from the airplanes
 
 | Day | Night |
 |:---:|:---:|
-| <img src="screenshots/day.png" width="400"/> | <img src="screenshots/night.png" width="400"/> |
+| <img src="day.png" width="400"/> | <img src="night.png" width="400"/> |
 | **Rainy day** | **Rainy night** |
-| <img src="screenshots/day_rain.png" width="400"/> | <img src="screenshots/night_rain.png" width="400"/> |
+| <img src="day_rain.png" width="400"/> | <img src="night_rain.png" width="400"/> |
 
 ## 🧩 Code structure
 
